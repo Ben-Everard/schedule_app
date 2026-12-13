@@ -1,0 +1,8 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Personal voice samples and generated audio — never commit
+voices/*.wav
+*.wav

@@ -1,0 +1,15 @@
+{
+  "name": "local-house",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Local House AI — monorepo root",
+  "workspaces": [
+    "schema",
+    "core"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "openapi": "npm run openapi --workspace schema"
+  }
+}

@@ -1,0 +1,17 @@
+# Local House TTS worker — XTTS-v2 FALLBACK engine (app_xtts.py).
+# Superseded by Chatterbox (requirements.txt). Install into the ORIGINAL venv:
+#   python3 -m venv .venv
+#   .venv/bin/pip install -r requirements-xtts.txt
+#
+# Pinned as ONE mutually-compatible set. coqui-tts 0.27.5 ships prebuilt wheels
+# and targets transformers 4.57.x + torch >= 2.6. transformers is pinned to
+# 4.57.1 because later 4.57+ releases removed `isin_mps_friendly`, which
+# coqui-tts still imports.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+# [codec] pulls torchcodec, which torch 2.9+ requires for audio I/O.
+# torchcodec also needs ffmpeg installed (macOS: `brew install ffmpeg`).
+coqui-tts[codec]==0.27.5
+transformers==4.57.1
+torch>=2.6
+torchaudio>=2.6

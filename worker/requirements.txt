@@ -1,0 +1,15 @@
+# Local House TTS worker — Chatterbox (Resemble AI) voice cloning.
+#
+# Install into its OWN venv (kept separate from the XTTS fallback in
+# requirements-xtts.txt, whose torch/transformers pins conflict):
+#   python3 -m venv .venv-cbx
+#   .venv-cbx/bin/pip install -r requirements.txt
+#
+# IMPORTANT: setuptools must stay < 81. setuptools 81 removed `pkg_resources`,
+# which chatterbox's watermarker dep (resemble-perth) imports — without this pin
+# model loading fails with "'NoneType' object is not callable".
+setuptools<81
+
+chatterbox-tts==0.1.7   # pulls torch/torchaudio 2.6, transformers, perth
+fastapi>=0.115
+uvicorn[standard]>=0.30

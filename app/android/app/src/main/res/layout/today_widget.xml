@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mom's home-screen widget: calm, large, text-only, no scrolling. Day name is
+     the biggest element, then date, then the current/next thing. Tapping it
+     anywhere opens the full Today screen. Fields are filled from DayView by the
+     Flutter app via home_widget; empty lines are hidden ("empty means hidden"). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/today_widget_bg"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/widget_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textColor="#2B2B2B"
+        android:includeFontPadding="false"
+        android:text="Today" />
+
+    <TextView
+        android:id="@+id/widget_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textSize="18sp"
+        android:textColor="#4A4A4A"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/widget_part"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="#8A8A8A"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/widget_focus_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textSize="13sp"
+        android:textColor="#3B6B3B"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/widget_focus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textSize="22sp"
+        android:textColor="#2B2B2B"
+        android:maxLines="3"
+        android:ellipsize="end"
+        android:text="" />
+
+    <TextView
+        android:id="@+id/widget_upnext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textSize="16sp"
+        android:textColor="#4A4A4A"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:text="" />
+
+</LinearLayout>

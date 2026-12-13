@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Python virtual environments (the worker's deps — never committed)
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# SQLite database files (the hub's data — never committed)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Env / secrets (config lives in an env file on the hub)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
